@@ -5,4 +5,4 @@ you can enter the type of the subscription added (weekly, monthly, anualy) and t
 It can also show the annual charges of all the included monthly subscriptions for example- Netflix per month is $15.00, its annual charges will be $180.00 and Prime Video monthly subscription is $20.00 so annual charges will be $240.00 the app shows combined annual charges for both the subscription that will be $420.00.
 It can also copy lines with monthly subscription charges to the clipboard when clicked on copy lines button.
 It shows if any renew is to be done in the present week.
-<img width="1366" height="768" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/cc042b08-d56b-4fc6-901a-bf4377609a5a" />
+<img width="1366" height="768" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/99ea0224-6a30-4b02-9c09-c700ca4da849" />
