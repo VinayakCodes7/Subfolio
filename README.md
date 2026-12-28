@@ -1,0 +1,7 @@
+https://vinayak16790-lang.github.io/Subfolio/
+This is an app that manages all the weekly, monthly, annual subscription at one place.
+It can have multiple subscriptions.
+you can enter the type of the subscription added (weekly, monthly, anualy) and the type of app (software and other types).
+It can show the annual charges of all the included monthly subscriptions for example- Netflix per month is $15.00, its annual charges will be $180.00 and Prime Video monthly subscription is $20.00 so annual charges will be $240.00 the app shows combined annual charges for t=both the subscription that will be $420.00.
+it can also copy lines with monthly subscription charges to the clipboard when clicked on copy lines button.
+<img width="1366" height="768" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/0416b2d6-4cf6-4dd1-a703-a2bce5831ae4" />
